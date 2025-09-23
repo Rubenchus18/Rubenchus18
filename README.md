@@ -12,7 +12,7 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 
 ## 📊 Estadísticas
 
-![Tus Estadísticas](https://github-readme-stats.vercel.app/api?username=Rubenchus19&show_icons=true&hide_title=true&count_private=true&theme=radical&hide=prs,contribs&show=reviews,prs_merged)
+![Tus Estadísticas](https://github-readme-stats.vercel.app/api?username=Rubenchus18&show_icons=true&hide_title=true&count_private=true&theme=radical&hide=prs,contribs&show=reviews,prs_merged)
 
 ## 📫 Conécta conmigo
 
