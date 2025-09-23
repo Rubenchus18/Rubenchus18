@@ -15,9 +15,15 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-## 📊 Estadísticas
+## 📊 Mi Especialización Backend
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Rubenchus18&show_icons=true&theme=neon&count_private=true&line_height=30)
+mermaid
+radar-beta
+  title "Stack Tecnológico"
+  axis java["Java"], php["PHP"], sql["SQL"]
+  
+  curve mio["Mi Nivel"] {90, 85, 80}
+  max value 100
 
 ## 📫 Conécta conmigo
 
