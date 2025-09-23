@@ -17,7 +17,7 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 
 ## 🎯 Enfoque Backend
 
-![Lenguajes Especializados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&hide=html,css,scss,shell&theme=omni&layout=donut&langs_count=6)
+![Lenguajes Especializados](https://github-readme-stats.vercel.app/api/top-langs/?username=Rubenchus18&hide=html,css,scss,shell&theme=omni&layout=donut&langs_count=6)
 
 ## 📫 Conécta conmigo
 
