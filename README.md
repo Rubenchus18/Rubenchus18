@@ -10,6 +10,11 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
+## 🪄 FrontEnd
+
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
 ## 📊 Estadísticas
 
 ![Tus Estadísticas](https://github-readme-stats.vercel.app/api?username=Rubenchus18&show_icons=true&hide_title=true&count_private=true&theme=radical&hide=prs,contribs&show=reviews,prs_merged)
