@@ -2,7 +2,7 @@
 
 ## 💼 Desarrollador BackEnd
 
-[Breve descripción profesional - 2-3 líneas máximo]
+Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando siempre soluciones creativas y eficientes. Mi formación me ha permitido adquirir conocimientos en: Java, SQL , Python, HTML, CSS , así como en el uso de metodologías ágiles y buenas prácticas de desarrollo.
 
 ## 🛠️ Tecnologías y Herramientas
 
