@@ -13,6 +13,8 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 ## 📊 Estadísticas
 
 ![Tus Estadísticas](https://github-readme-stats.vercel.app/api?username=tuusuario&show_icons=true&theme=radical)
+![Static Badge](https://img.shields.io/badge/:badgeContent)
+
 
 ## 📫 Conécta conmigo
 
