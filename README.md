@@ -17,7 +17,7 @@ Me apasiona la programación y disfruto enfrentándome a nuevos retos, buscando 
 
 ## 🎯 Enfoque Backend
 
-![Tus Estadísticas](https://github-readme-stats.vercel.app/api?username=Rubenchus18&show_icons=true&hide_title=true&count_private=true&theme=radical&hide=prs,contribs&show=reviews,prs_merged)
+![Lenguajes Top](https://github-readme-stats.vercel.app/api/top-langs/?username=Rubenchus18&layout=compact&theme=dark&hide=html,css,javascript&langs_count=6)
 
 ## 📫 Conécta conmigo
 
