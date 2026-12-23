@@ -28,16 +28,3 @@ Me apasiona la programación y disfruto resolviendo problemas complejos con solu
 
 ---
 
-## 🚀 Proyectos Destacados
-> *Sustituye estos enlaces por tus repositorios más sólidos (idealmente con APIs, BBDD o tests).*
-
-- **[Nombre del Proyecto 1](#)** — Breve descripción técnica (stack, arquitectura o problema resuelto).
-- **[Nombre del Proyecto 2](#)** — Breve descripción técnica.
-
----
-
-## 📫 Contacto
-- **LinkedIn:** [Tu perfil](#)
-- **Email:** tu-correo@ejemplo.com
-
-
